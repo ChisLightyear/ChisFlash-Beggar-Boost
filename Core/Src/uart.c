@@ -757,7 +757,6 @@ static void gbcRomWaitForDone(uint16_t addr, uint8_t expectedValue)
         if (value == expectedValue) break;
         if (cmdBuf_p == 0) break;
         if ((HAL_GetTick() - startTick) > OPERATION_TIMEOUT) break;
-        __WFI();
     }
 }
 
